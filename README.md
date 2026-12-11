@@ -1,10 +1,10 @@
 # `raid` — RAI Diagram Seeder & Manager
 
-## Latest Version 4.7.5
+## Latest Version 4.7.6
 
-Show the executing machine as "on <machine>" in the CLI banner. Size both decorative rules to the complete heading, including the hostname; preserve bold cyan styling and plain redirected output.
+Coordinated 4.7.6 release; public behavior is aligned with the synchronized platform.
 
-Latest release notes: [RaidSeeder 4.7.5 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v4.x/RaidSeeder_RELEASE_NOTES_4.x.md#475).
+Latest release notes: [RaidSeeder 4.7.6 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v4.x/RaidSeeder_RELEASE_NOTES_4.x.md#476).
 
 ## Previous Versions
 
@@ -107,7 +107,7 @@ same command, migrate explicitly:
 
 ```bash
 dotnet tool uninstall --global RaidCli
-dotnet tool install --global RaidSeeder --version 4.7.5
+dotnet tool install --global RaidSeeder --version 4.7.6
 ```
 
 ## Commands
