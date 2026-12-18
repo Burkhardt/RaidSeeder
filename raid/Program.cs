@@ -448,10 +448,7 @@ public static class Program
 	}
 
 	private static string DiagramId(string itemId, int number, string nameExt)
-	{
-		var stem = number == ItemTreeTextFile.NoItemNumber ? itemId : $"{itemId}_{number:D3}";
-		return string.IsNullOrWhiteSpace(nameExt) ? stem : $"{stem}_{nameExt}";
-	}
+		=> ItemTreeTextFile.ComposeStem(itemId, number, string.IsNullOrWhiteSpace(nameExt) ? string.Empty : nameExt);
 
 	private static string Version()
 	{
