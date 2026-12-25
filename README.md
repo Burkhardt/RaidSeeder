@@ -1,10 +1,10 @@
 # `raid` — RAI Diagram Seeder & Manager
 
-## Latest Version 5.1.0
+## Latest Version 5.1.1
 
-Coordinated 5.1.0 release; public behavior is aligned with the synchronized platform.
+Coordinated 5.1.1 release; public behavior is aligned with the synchronized platform.
 
-Latest release notes: [RaidSeeder 5.1.0 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v5.x/RaidSeeder_RELEASE_NOTES_5.x.md#510).
+Latest release notes: [RaidSeeder 5.1.1 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v5.x/RaidSeeder_RELEASE_NOTES_5.x.md#511).
 
 ## Previous Versions
 
@@ -107,7 +107,7 @@ same command, migrate explicitly:
 
 ```bash
 dotnet tool uninstall --global RaidCli
-dotnet tool install --global RaidSeeder --version 5.1.0
+dotnet tool install --global RaidSeeder --version 5.1.1
 ```
 
 ## Commands
